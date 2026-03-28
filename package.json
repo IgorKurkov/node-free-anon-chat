@@ -12,7 +12,7 @@
   "license": "ISC",
   "dependencies": {
     "body-parser": "^1.18.2",
-    "express": "^4.16.2",
+    "express": "^4.22.1",
     "mongoose": "^5.0.2",
     "node-fetch": "^1.7.3",
     "nodemon": "^1.14.11",
@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "body-parser": "^1.18.2",
-    "express": "^4.16.2",
+    "express": "^4.22.1",
     "mongoose": "^5.0.2",
     "node-fetch": "^1.7.3",
     "nodemon": "^1.14.11",
